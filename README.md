@@ -13,12 +13,12 @@ Responsive user interface.
 
 🛠️ Technologies Used
 
-HTML5
-CSS3
-JavaScript (ES6)
-Bootstrap 5
-Bootstrap Icons
-Fetch API
+HTML5,
+CSS3,
+JavaScript (ES6),
+Bootstrap 5,
+Bootstrap Icons,
+Fetch API,
 OpenWeatherMap API
 
 📸 Application Preview
